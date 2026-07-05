@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuzak Avcısı — Soru çözdüren değil, tuzağı gördüren</title>
+<style>
+  :root{--lacivert:#0f2452;--mavi:#2563eb;--kirmizi:#dc2626;--yesil:#16a34a;--gri:#64748b;--bg:#f8fafc}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,'Segoe UI',Roboto,sans-serif;color:#0f172a;background:var(--bg);line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(160deg,#0f2452,#1e3a8a);color:#fff;padding:54px 0 46px;text-align:center}
+  .logo{font-weight:800;letter-spacing:.5px;font-size:15px;opacity:.9;text-transform:uppercase}
+  h1{font-size:30px;margin:14px 0 8px;line-height:1.25}
+  .slogan{font-size:18px;color:#bfdbfe;margin:0 0 6px}
+  .alt{font-size:15px;color:#cbd5e1}
+  section{padding:38px 0}
+  h2{font-size:22px;margin:0 0 14px}
+  .card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+  .soru{font-size:17px;font-weight:600}
+  .opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border:1.5px solid #e5e7eb;border-radius:10px;background:#fff;font-size:16px;cursor:pointer;transition:.15s}
+  .opt:hover{border-color:var(--mavi)}
+  .opt.dogru{border-color:var(--yesil);background:#f0fdf4}
+  .opt.yanlis{border-color:var(--kirmizi);background:#fef2f2}
+  .aciklama{margin-top:14px;padding:14px;border-left:4px solid var(--mavi);background:#eff6ff;border-radius:8px;font-size:15px;display:none}
+  .aciklama.goster{display:block}
+  .vurgu{color:var(--kirmizi);font-weight:700}
+  form{margin-top:14px}
+  input{width:100%;padding:13px 14px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:16px;margin:8px 0}
+  button.cta{background:var(--kirmizi);color:#fff;border:none;border-radius:10px;padding:14px;font-size:17px;font-weight:700;width:100%;cursor:pointer}
+  button.cta:hover{background:#b91c1c}
+  .kvkk{font-size:13px;color:var(--gri);margin-top:10px}
+  .ok{display:none;background:#f0fdf4;border:1px solid #86efac;color:#166534;padding:14px;border-radius:10px;margin-top:12px}
+  footer{text-align:center;color:var(--gri);font-size:13px;padding:30px 0 50px}
+  .pill{display:inline-block;background:#eff6ff;color:#1d4ed8;border-radius:20px;padding:4px 12px;font-size:13px;font-weight:600;margin-bottom:10px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo">🎯 Tuzak Avcısı</div>
+    <h1>Soru çözdüren değil,<br><span style="color:#fca5a5">tuzağı gördüren.</span></h1>
+    <p class="slogan">Sınav seni avlamadan, sen tuzağı gör.</p>
+    <p class="alt">LGS'de sınav yapıcının kurduğu çeldirici mantığını çocuğunuza öğreten platform.</p>
+  </div>
+</header>
+
+<section class="wrap">
+  <span class="pill">Önce kendin dene</span>
+  <h2>Çoğu adayın düştüğü tuzak 👇</h2>
+  <div class="card">
+    <p class="soru">Etiket fiyatı 1.200 TL olan koşu ayakkabısına önce %25 indirim, kasada indirimli fiyat üzerinden %20 daha indirim yapılıyor. Son fiyat kaç TL?</p>
+    <button class="opt" data-v="660">A) 660 TL</button>
+    <button class="opt" data-v="720" data-dogru="1">B) 720 TL</button>
+    <button class="opt" data-v="900">C) 900 TL</button>
+    <button class="opt" data-v="480">D) 480 TL</button>
+    <div class="aciklama" id="aciklama">
+      <b>Doğru: 720 TL.</b> 1.200 × 0,75 = 900 → 900 × 0,80 = <b>720</b>.<br>
+      <span class="vurgu">Tuzak:</span> %25 + %20 = %45 sanıp <b>660</b> demek — yüzdeler toplanmaz, her indirim önceki fiyata uygulanır.
+      <b>900</b> = sadece ilk indirim; <b>480</b> = son fiyat değil indirim tutarı.<br>
+      <b>Desen:</b> Ardışık yüzde = çarp, toplama.
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="card">
+    <h2 style="margin-top:0">Her hafta bir tuzak — yakında</h2>
+    <p>Her hafta gerçek LGS desenlerinden bir tuzak sorusunu çözümüyle paylaşıyoruz. Şimdilik en güncel tuzakları <b>Instagram'dan</b> takip et; çözümlü tuzağı istersen gönderinin altına <b>TUZAK</b> yaz, DM'den gönderelim.</p>
+    
+    <a class="cta" href="https://instagram.com/tuzakavcisi1" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Instagram'da takip et →</a>
+    <p class="kvkk">🔒 Öğrenci verisi toplanmaz. E-posta bülteni, veli onayı ve gerekli KVKK aydınlatması tamamlanınca açılacaktır.</p>
+  </div>
+</section>
+
+<footer>
+  Tuzak Avcısı · Faceless eğitim içeriği · Sorular özgündür, gerçek sınav örneklerine yalnızca kaynak belirtilerek atıf yapılır.
+</footer>
+
+<script>
+  document.querySelectorAll('.opt').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.opt').forEach(function(x){x.disabled=true;});
+      if(b.dataset.dogru){b.classList.add('dogru');}
+      else{b.classList.add('yanlis');document.querySelector('.opt[data-dogru]').classList.add('dogru');}
+      document.getElementById('aciklama').classList.add('goster');
+    });
+  });
+  function tesekkur(){
+    // Form gizli iframe'e gönderilir (kullanıcı sayfada kalır), sonra teşekkür gösterilir.
+    setTimeout(function(){
+      document.getElementById('form').style.display='none';
+      document.getElementById('ok').style.display='block';
+    },500);
+  }
+</script>
+</body>
+</html>
